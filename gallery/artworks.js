@@ -142,5 +142,21 @@ window.GALLERY_ARTWORKS=[
     "asset": "ducal-ep03-ita-revised.png",
     "width": 1344,
     "height": 1024
+  },
+  {
+    "id": "clarice-ep01",
+    "workId": "roleact-villainess-school",
+    "work": "悪役令嬢見習いクラリス ～高笑いは放課後に～",
+    "part": "第1話「魔王の前で笑えますか」",
+    "title": "……本番は放課後にするわ",
+    "scene": "クラリスが枕で高笑いをこらえ、レオノーラと目が合う。",
+    "caption": "",
+    "note": "",
+    "type": "本編挿絵",
+    "style": "遊域工房式墨絵",
+    "status": "正式採用済み",
+    "asset": "clarice-ep01-after-school.png",
+    "width": 1344,
+    "height": 1024
   }
 ];
