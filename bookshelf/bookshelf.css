@@ -94,3 +94,11 @@
 }
 
 .title-phrase{display:inline-block;max-width:100%;}
+
+#series-guide {scroll-margin-top:5rem}
+.series-jump {text-align:center;margin:1rem auto}
+.series-routes,.series-origins ul {padding:0;list-style:none;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(16rem,100%),1fr));gap:.8rem 1.5rem}
+.series-routes li,.series-origins li {display:grid;gap:.25rem;align-content:start}
+.series-routes a,.series-origins a,.series-jump a {text-decoration:underline;text-underline-offset:.2em}
+.series-origins {margin:1.25rem 0}
+.series-origins summary {cursor:pointer;font-weight:bold}
